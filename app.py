@@ -36,6 +36,8 @@ from viz_engine import (
 from path_utils import MODELS
 
 
+import utils.transport
+import utils.session
 # ── Streamlit Configuration ───────────────────────────────────────────
 st.set_page_config(
     page_title="Transformer from Scratch — AI Oracle",
